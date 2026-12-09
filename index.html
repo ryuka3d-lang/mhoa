@@ -3,61 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <title>Mhoa | Alta Costura y Diseño Profesional</title>
-    <meta name="description" content="Mhoa: Confección de alta costura a medida y línea profesional de uniformes para enfermería y docencia. Elegancia, funcionalidad y diseño de autor.">
-    <meta name="keywords" content="alta costura, uniformes de enfermería, delantales para profesores, confección a medida, diseño de autor, Mhoa">
-    <meta name="author" content="Mhoa">
-    <meta name="robots" content="index, follow">
-    
-    <meta property="og:title" content="Mhoa | Alta Costura y Diseño Profesional">
-    <meta property="og:description" content="Elegancia a medida. Funcionalidad con propósito. Descubrí nuestra línea de alta costura y uniformes profesionales.">
-    <meta property="og:image" content="favicon.png">
-    <meta property="og:url" content="https://tu-usuario.github.io/mhoa/">
-    <meta property="og:type" content="website">
-
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="favicon.png">
-    <link rel="apple-touch-icon" href="favicon.png">
-    
+    <title>Mhoa | Alta Costura, Línea Profesional y Deco</title>
+    <meta name="description" content="Mhoa: Alta costura, uniformes profesionales y decoración de interiores. Elegancia y diseño de autor.">
+    <link rel="icon" type="image/png" href="favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-    
     <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
 
     <style>
         :root {
-            --primary: #000000;
-            --primary-dark: #1a1a1a;
-            --primary-light: #404040;
-            --background: #ffffff;
-            --surface: #f8f8f8;
-            --surface-alt: #ffffff;
-            --text: #111111;
-            --text-muted: #666666;
-            --border: #e5e5e5;
-            --shadow-sm: 0 1px 3px rgba(0,0,0,0.05);
-            --shadow-md: 0 4px 12px rgba(0,0,0,0.08);
-            --shadow-lg: 0 10px 30px rgba(0,0,0,0.12);
-            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --primary: #000000; --primary-dark: #1a1a1a; --background: #ffffff; --surface: #f8f8f8;
+            --surface-alt: #ffffff; --text: #111111; --text-muted: #666666; --border: #e5e5e5;
+            --shadow-md: 0 4px 12px rgba(0,0,0,0.08); --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
         }
-
         body.dark-mode {
-            --primary: #ffffff;
-            --primary-dark: #e5e5e5;
-            --primary-light: #a3a3a3;
-            --background: #0a0a0a;
-            --surface: #171717;
-            --surface-alt: #0a0a0a;
-            --text: #ffffff;
-            --text-muted: #a3a3a3;
-            --border: #262626;
-            --shadow-sm: 0 1px 3px rgba(0,0,0,0.3);
-            --shadow-md: 0 4px 12px rgba(0,0,0,0.4);
-            --shadow-lg: 0 10px 30px rgba(0,0,0,0.5);
+            --primary: #ffffff; --primary-dark: #e5e5e5; --background: #0a0a0a; --surface: #171717;
+            --surface-alt: #0a0a0a; --text: #ffffff; --text-muted: #a3a3a3; --border: #262626;
         }
-
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { font-family: 'Montserrat', sans-serif; background-color: var(--background); color: var(--text); line-height: 1.6; overflow-x: hidden; transition: background-color 0.3s ease, color 0.3s ease; }
         h1, h2, h3, h4 { font-family: 'Playfair Display', serif; font-weight: 600; letter-spacing: -0.02em; }
@@ -69,16 +32,13 @@
         header { background: var(--background); padding: 1rem 5%; position: sticky; top: 0; z-index: 100; border-bottom: 1px solid var(--border); backdrop-filter: blur(10px); background-color: rgba(255,255,255,0.95); }
         body.dark-mode header { background-color: rgba(10,10,10,0.95); }
         .nav-container { display: flex; justify-content: space-between; align-items: center; max-width: 1400px; margin: 0 auto; }
-        
         .logo-container { display: flex; align-items: center; }
         .logo-img { height: 50px; width: auto; transition: var(--transition); }
         .logo-img:hover { transform: scale(1.05); opacity: 0.8; }
-        
-        .nav-links { display: flex; gap: 2rem; align-items: center; }
-        .nav-links a { color: var(--text); font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; position: relative; }
+        .nav-links { display: flex; gap: 1.5rem; align-items: center; }
+        .nav-links a { color: var(--text); font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; position: relative; }
         .nav-links a::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 1px; background: var(--primary); transition: var(--transition); }
         .nav-links a:hover::after { width: 100%; }
-        
         .controls { display: flex; gap: 12px; align-items: center; }
         .control-btn, .cart-btn { background: transparent; border: 1px solid var(--border); padding: 8px 16px; border-radius: 4px; font-weight: 600; color: var(--text); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; display: flex; align-items: center; gap: 6px; transition: var(--transition); }
         .control-btn:hover, .cart-btn:hover { border-color: var(--primary); background: var(--primary); color: var(--background); }
@@ -98,125 +58,20 @@
         .btn-secondary { background: transparent; color: var(--text); padding: 14px 36px; border-radius: 2px; font-weight: 600; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.1em; border: 1px solid var(--border); }
         .btn-secondary:hover { border-color: var(--primary); }
 
-        /* SEPARADOR DE MARCA */
-        .brand-divider { 
-            position: relative; 
-            padding: 6rem 5%; 
-            overflow: hidden;
-            min-height: 500px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border-top: 1px solid var(--border);
-            border-bottom: 1px solid var(--border);
-        }
-
-        .brand-divider-bg {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background-image: url('trama-clara.png');
-            background-repeat: repeat;
-            background-size: 500px;
-            filter: blur(1px);
-            opacity: 0.04;
-            z-index: 0;
-        }
-
-        body.dark-mode .brand-divider-bg {
-            background-image: url('trama-oscura.png');
-            opacity: 0.04;
-        }
-
-        .brand-divider-overlay {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(255, 255, 255, 0.4);
-            z-index: 1;
-        }
-
-        body.dark-mode .brand-divider-overlay {
-            background: rgba(10, 10, 10, 0.4);
-        }
-
-        .brand-divider-content {
-            position: relative;
-            z-index: 2;
-            max-width: 1200px;
-            width: 100%;
-            display: grid;
-            grid-template-columns: 1fr 1.3fr;
-            gap: 4rem;
-            align-items: center;
-        }
-
-        .divider-image {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .divider-image img {
-            width: 220px;
-            height: auto;
-            filter: drop-shadow(0 10px 30px rgba(0,0,0,0.2));
-            margin-bottom: 1.5rem;
-            transition: var(--transition);
-        }
-
-        .divider-text {
-            text-align: left;
-        }
-
-        .sub-brand-badge { 
-            display: inline-block; 
-            padding: 6px 16px; 
-            border: 1px solid var(--primary); 
-            border-radius: 20px; 
-            font-size: 0.7rem; 
-            text-transform: uppercase; 
-            letter-spacing: 0.15em; 
-            margin-bottom: 1.5rem; 
-            font-weight: 700; 
-            background: rgba(255,255,255,0.7);
-            backdrop-filter: blur(4px);
-        }
-
-        body.dark-mode .sub-brand-badge {
-            background: rgba(0,0,0,0.7);
-        }
-
-        .brand-divider h2 { 
-            font-size: 2.5rem; 
-            margin-bottom: 1.2rem; 
-            line-height: 1.2;
-            color: var(--text);
-        }
-
-        .brand-divider p { 
-            color: var(--text-muted); 
-            font-size: 1.05rem;
-            line-height: 1.8;
-            font-weight: 400; 
-        }
-
-        @media (max-width: 768px) {
-            .brand-divider { padding: 4rem 1.5rem; }
-            .brand-divider-content { 
-                grid-template-columns: 1fr; 
-                gap: 2rem;
-                text-align: center;
-            }
-            .divider-text { text-align: center; }
-            .divider-image img { width: 160px; }
-            .brand-divider h2 { font-size: 1.8rem; }
-        }
+        /* SEPARADORES DE MARCA (PROFESIONAL Y DECO) */
+        .brand-divider { position: relative; padding: 6rem 5%; overflow: hidden; min-height: 450px; display: flex; align-items: center; justify-content: center; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+        .brand-divider-bg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-image: url('trama-clara.png'); background-repeat: repeat; background-size: 250px; filter: blur(1px); opacity: 0.4; z-index: 0; }
+        body.dark-mode .brand-divider-bg { background-image: url('trama-oscura.png'); opacity: 0.35; }
+        .brand-divider-overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(255, 255, 255, 0.4); z-index: 1; }
+        body.dark-mode .brand-divider-overlay { background: rgba(10, 10, 10, 0.4); }
+        .brand-divider-content { position: relative; z-index: 2; max-width: 1200px; width: 100%; display: grid; grid-template-columns: 1fr 1.3fr; gap: 4rem; align-items: center; }
+        .divider-image { display: flex; flex-direction: column; align-items: center; justify-content: center; }
+        .divider-image img { width: 200px; height: auto; filter: drop-shadow(0 10px 30px rgba(0,0,0,0.2)); margin-bottom: 1.5rem; transition: var(--transition); }
+        .divider-text { text-align: left; }
+        .sub-brand-badge { display: inline-block; padding: 6px 16px; border: 1px solid var(--primary); border-radius: 20px; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.15em; margin-bottom: 1.5rem; font-weight: 700; background: rgba(255,255,255,0.7); backdrop-filter: blur(4px); }
+        body.dark-mode .sub-brand-badge { background: rgba(0,0,0,0.7); }
+        .brand-divider h2 { font-size: 2.5rem; margin-bottom: 1.2rem; line-height: 1.2; color: var(--text); }
+        .brand-divider p { color: var(--text-muted); font-size: 1.05rem; line-height: 1.8; font-weight: 400; }
 
         /* FILTROS */
         .filters-section { background: var(--background); padding: 2rem 1rem; position: sticky; top: 73px; z-index: 50; border-bottom: 1px solid var(--border); }
@@ -231,41 +86,14 @@
         .section-header h2 { font-size: 2.5rem; margin-bottom: 1rem; }
         .section-header p { color: var(--text-muted); font-size: 1.1rem; max-width: 600px; margin: 0 auto; font-weight: 400; }
         .catalog { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 2.5rem; }
-        
         .product-card { background: var(--surface-alt); border: 1px solid var(--border); display: flex; flex-direction: column; position: relative; transition: var(--transition); cursor: pointer; }
         .product-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); border-color: var(--primary); }
-        .product-card.professional { border-radius: 0; }
-        .product-card.professional .product-img-container { height: 320px; }
-        
         .product-img-container { position: relative; overflow: hidden; height: 380px; background: var(--surface); }
         .product-img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
         .product-card:hover .product-img { transform: scale(1.03); }
-        
-        /* BADGES */
-        .product-badge {
-            position: absolute;
-            top: 15px;
-            right: 15px;
-            padding: 6px 14px;
-            border-radius: 20px;
-            font-size: 0.7rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            z-index: 3;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
-        }
-        
-        .badge-new {
-            background: #10b981;
-            color: white;
-        }
-        
-        .badge-popular {
-            background: #f59e0b;
-            color: white;
-        }
-        
+        .product-badge { position: absolute; top: 15px; right: 15px; padding: 6px 14px; border-radius: 20px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; z-index: 3; box-shadow: 0 2px 8px rgba(0,0,0,0.15); }
+        .badge-new { background: #10b981; color: white; }
+        .badge-popular { background: #f59e0b; color: white; }
         .product-info { padding: 1.5rem; flex-grow: 1; display: flex; flex-direction: column; }
         .product-category { font-size: 0.7rem; text-transform: uppercase; color: var(--text-muted); font-weight: 700; letter-spacing: 0.15em; margin-bottom: 0.75rem; }
         .product-title { font-family: 'Playfair Display', serif; font-size: 1.3rem; font-weight: 600; margin-bottom: 0.75rem; color: var(--text); line-height: 1.3; }
@@ -285,59 +113,21 @@
         .back-btn { background: transparent; border: 1px solid var(--border); padding: 10px 24px; border-radius: 2px; cursor: pointer; font-weight: 600; color: var(--text); margin-bottom: 2rem; display: inline-flex; align-items: center; gap: 8px; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 0.05em; }
         .back-btn:hover { border-color: var(--primary); }
         .product-detail { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; background: var(--surface-alt); padding: 2rem; border: 1px solid var(--border); }
-        
-        /* CARRUSEL */
         .product-gallery { position: relative; }
         .carousel-container { position: relative; width: 100%; }
         .carousel-main { width: 100%; height: 600px; overflow: hidden; border-radius: 4px; background: var(--surface); position: relative; }
         .carousel-slide { position: absolute; top: 0; left: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 0.5s ease; }
         .carousel-slide.active { opacity: 1; }
         .carousel-slide img { width: 100%; height: 100%; object-fit: cover; }
-        .carousel-btn {
-            position: absolute;
-            top: 50%;
-            transform: translateY(-50%);
-            background: rgba(255,255,255,0.9);
-            border: none;
-            width: 45px;
-            height: 45px;
-            border-radius: 50%;
-            cursor: pointer;
-            font-size: 1.5rem;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: var(--transition);
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-            z-index: 2;
-        }
+        .carousel-btn { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(255,255,255,0.9); border: none; width: 45px; height: 45px; border-radius: 50%; cursor: pointer; font-size: 1.5rem; display: flex; align-items: center; justify-content: center; transition: var(--transition); box-shadow: 0 2px 10px rgba(0,0,0,0.1); z-index: 2; }
         .carousel-btn:hover { background: white; transform: translateY(-50%) scale(1.1); }
-        .carousel-prev { left: 15px; }
-        .carousel-next { right: 15px; }
+        .carousel-prev { left: 15px; } .carousel-next { right: 15px; }
         .carousel-thumbnails { display: flex; gap: 10px; margin-top: 1rem; overflow-x: auto; padding: 5px 0; }
-        .carousel-thumb {
-            width: 80px;
-            height: 80px;
-            object-fit: cover;
-            border-radius: 4px;
-            cursor: pointer;
-            border: 2px solid var(--border);
-            transition: var(--transition);
-            flex-shrink: 0;
-        }
-        .carousel-thumb:hover { border-color: var(--primary); }
-        .carousel-thumb.active { border-color: var(--primary); border-width: 3px; }
+        .carousel-thumb { width: 80px; height: 80px; object-fit: cover; border-radius: 4px; cursor: pointer; border: 2px solid var(--border); transition: var(--transition); flex-shrink: 0; }
+        .carousel-thumb:hover, .carousel-thumb.active { border-color: var(--primary); }
         .carousel-dots { display: flex; justify-content: center; gap: 8px; margin-top: 1rem; }
-        .carousel-dot {
-            width: 10px;
-            height: 10px;
-            border-radius: 50%;
-            background: var(--border);
-            cursor: pointer;
-            transition: var(--transition);
-        }
+        .carousel-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--border); cursor: pointer; transition: var(--transition); }
         .carousel-dot.active { background: var(--primary); width: 30px; border-radius: 5px; }
-        
         .product-detail-info h1 { font-size: 2.5rem; margin-bottom: 1rem; }
         .detail-category { font-size: 0.75rem; text-transform: uppercase; color: var(--text-muted); font-weight: 700; letter-spacing: 0.15em; margin-bottom: 1rem; display: inline-block; border-bottom: 1px solid var(--primary); padding-bottom: 4px; }
         .detail-description { color: var(--text-muted); font-size: 1rem; line-height: 1.8; margin: 1.5rem 0; font-weight: 400; }
@@ -355,10 +145,10 @@
         .cart-header h2 { font-size: 1.5rem; font-family: 'Playfair Display', serif; }
         .cart-close { background: none; border: none; font-size: 1.5rem; cursor: pointer; color: var(--text); }
         .cart-item { display: flex; gap: 1rem; padding: 1.5rem 0; border-bottom: 1px solid var(--border); align-items: center; }
-        .cart-item-img { width: 70px; height: 90px; object-fit: cover; }
+        .cart-item-img { width: 70px; height: 90px; object-fit: cover; border-radius: 4px; }
         .cart-item-info { flex-grow: 1; }
         .cart-item-title { font-family: 'Playfair Display', serif; font-weight: 600; color: var(--text); font-size: 1rem; margin-bottom: 4px; }
-        .cart-item-remove { background: none; border: none; color: var(--text-muted); cursor: pointer; font-size: 1.2rem; transition: var(--transition); }
+        .cart-item-remove { background: none; border: none; color: var(--text-muted); cursor: pointer; font-size: 1.2rem; }
         .cart-item-remove:hover { color: #ef4444; }
         .cart-empty { text-align: center; color: var(--text-muted); padding: 4rem 0; font-style: italic; font-weight: 400; }
         .cart-footer { position: sticky; bottom: 0; background: var(--background); padding-top: 1.5rem; border-top: 1px solid var(--border); margin-top: 1rem; }
@@ -383,8 +173,6 @@
         .footer-col p, .footer-col a { color: rgba(255,255,255,0.7); font-size: 0.9rem; line-height: 2; display: block; font-weight: 400; }
         .footer-col a:hover { color: #ffffff; }
         .footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); padding-top: 2rem; text-align: center; color: rgba(255,255,255,0.4); font-size: 0.85rem; font-weight: 400; }
-
-        /* BOTÓN FLOTANTE WHATSAPP */
         .float-wpp { position: fixed; bottom: 30px; right: 30px; background: #25D366; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4); z-index: 999; transition: var(--transition); }
         .float-wpp svg { width: 30px; height: 30px; }
         .float-wpp:hover { transform: scale(1.1); background: #128C7E; }
@@ -396,15 +184,11 @@
             .product-detail { grid-template-columns: 1fr; gap: 2rem; padding: 1rem; }
             .carousel-main { height: 400px; }
             .cart-panel { width: 100%; right: -100%; }
+            .brand-divider-content { grid-template-columns: 1fr; gap: 2rem; text-align: center; }
+            .divider-text { text-align: center; }
         }
-
-        body.dark-mode .logo-img {
-            filter: invert(1);
-        }
-        
-        body.dark-mode .divider-image img {
-            filter: invert(1) drop-shadow(0 10px 30px rgba(255,255,255,0.15));
-        }
+        body.dark-mode .logo-img { filter: invert(1); }
+        body.dark-mode .divider-image img { filter: invert(1) drop-shadow(0 10px 30px rgba(255,255,255,0.15)); }
     </style>
 </head>
 <body>
@@ -416,14 +200,13 @@
             </a>
             <nav class="nav-links">
                 <a onclick="navigateTo('catalogo')">Colección</a>
-                <a onclick="navigateTo('linea-profesional')">Línea Profesional</a>
+                <a onclick="navigateTo('linea-profesional')">Profesional</a>
+                <a onclick="navigateTo('mhoa-deco')">Mhoa Deco</a>
                 <a onclick="navigateTo('proceso')">El Proceso</a>
                 <a onclick="navigateTo('contacto')">Contacto</a>
             </nav>
             <div class="controls">
-                <button class="cart-btn" onclick="toggleCart()">
-                    Bolsa <span class="cart-count" id="cartCount">0</span>
-                </button>
+                <button class="cart-btn" onclick="toggleCart()">Bolsa <span class="cart-count" id="cartCount">0</span></button>
                 <button class="control-btn" id="themeBtn" onclick="toggleTheme()">Modo Oscuro</button>
             </div>
         </div>
@@ -431,27 +214,18 @@
 
     <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
     <div class="cart-panel" id="cartPanel">
-        <div class="cart-header">
-            <h2>Tu Consulta</h2>
-            <button class="cart-close" onclick="toggleCart()">✕</button>
-        </div>
-        <div class="cart-items" id="cartItems">
-            <div class="cart-empty">No hay artículos seleccionados</div>
-        </div>
-        <div class="cart-footer">
-            <button class="cart-send-btn" id="cartSendBtn" onclick="sendCartWhatsApp()" disabled>
-                Enviar consulta por WhatsApp
-            </button>
-        </div>
+        <div class="cart-header"><h2>Tu Consulta</h2><button class="cart-close" onclick="toggleCart()">✕</button></div>
+        <div class="cart-items" id="cartItems"><div class="cart-empty">No hay artículos seleccionados</div></div>
+        <div class="cart-footer"><button class="cart-send-btn" id="cartSendBtn" onclick="sendCartWhatsApp()" disabled>Enviar consulta por WhatsApp</button></div>
     </div>
 
     <section class="hero">
         <div class="hero-content">
             <h1>Elegancia a medida.<br><em>Funcionalidad con propósito.</em></h1>
-            <p>Alta costura de autor y diseño profesional para quienes cuidan y enseñan. Cada puntada cuenta una historia de dedicación.</p>
+            <p>Alta costura de autor, diseño profesional y decoración de interiores. Cada detalle cuenta una historia de dedicación.</p>
             <div class="hero-buttons">
                 <a onclick="navigateTo('catalogo')" class="btn-primary" style="cursor:pointer">Explorar Colección</a>
-                <a onclick="navigateTo('linea-profesional')" class="btn-secondary" style="cursor:pointer">Ver Línea Profesional</a>
+                <a onclick="navigateTo('mhoa-deco')" class="btn-secondary" style="cursor:pointer">Ver Mhoa Deco</a>
             </div>
         </div>
     </section>
@@ -459,16 +233,26 @@
     <section id="linea-profesional" class="brand-divider">
         <div class="brand-divider-bg"></div>
         <div class="brand-divider-overlay"></div>
-        
         <div class="brand-divider-content">
-            <div class="divider-image">
-                <img src="favicon.png" alt="Mhoa Professional">
-            </div>
-            
+            <div class="divider-image"><img src="favicon.png" alt="Mhoa Professional"></div>
             <div class="divider-text">
                 <span class="sub-brand-badge">Mhoa Professional</span>
                 <h2>Diseño profesional que se siente como alta costura</h2>
                 <p>Uniformes de enfermería y delantales para docencia confeccionados con telas tecnológicas, cortes ergonómicos y la misma atención al detalle que define nuestra marca.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- NUEVA SECCIÓN: MHOA DECO -->
+    <section id="mhoa-deco" class="brand-divider">
+        <div class="brand-divider-bg"></div>
+        <div class="brand-divider-overlay"></div>
+        <div class="brand-divider-content">
+            <div class="divider-image"><img src="favicon.png" alt="Mhoa Deco"></div>
+            <div class="divider-text">
+                <span class="sub-brand-badge">Mhoa Deco</span>
+                <h2>Espacios que inspiran, detalles que enamoran</h2>
+                <p>Decoración de interiores con sello de autor. Piezas únicas, textiles y objetos de diseño pensados para transformar tu hogar en un refugio de estilo y calidez.</p>
             </div>
         </div>
     </section>
@@ -479,6 +263,7 @@
             <button class="filter-btn" onclick="filterProducts('alta costura', event)">Alta Costura</button>
             <button class="filter-btn" onclick="filterProducts('enfermeria', event)">Enfermería</button>
             <button class="filter-btn" onclick="filterProducts('docencia', event)">Docencia</button>
+            <button class="filter-btn" onclick="filterProducts('deco', event)">Mhoa Deco</button>
             <button class="filter-btn" onclick="filterProducts('accesorios', event)">Accesorios</button>
         </div>
     </section>
@@ -500,374 +285,125 @@
         <h2>Nuestro Proceso</h2>
         <p>De la idea a la prenda final, acompañamos cada paso con dedicación artesanal.</p>
         <div class="steps">
-            <div class="step">
-                <div class="step-number">01</div>
-                <h3>Consulta y Diseño</h3>
-                <p>Nos reunimos para entender tu visión, tomar medidas o definir las necesidades institucionales de tu equipo.</p>
-            </div>
-            <div class="step">
-                <div class="step-number">02</div>
-                <h3>Selección y Prueba</h3>
-                <p>Elegimos juntos las telas y realizamos pruebas de ajuste para garantizar comodidad y estética impecable.</p>
-            </div>
-            <div class="step">
-                <div class="step-number">03</div>
-                <h3>Confección Artesanal</h3>
-                <p>Cada prenda es cortada y cosida a mano o con maquinaria de precisión, controlando cada detalle de calidad.</p>
-            </div>
+            <div class="step"><div class="step-number">01</div><h3>Consulta y Diseño</h3><p>Nos reunimos para entender tu visión, tomar medidas o definir las necesidades de tu espacio.</p></div>
+            <div class="step"><div class="step-number">02</div><h3>Selección y Prueba</h3><p>Elegimos juntos los materiales y realizamos pruebas para garantizar un resultado impecable.</p></div>
+            <div class="step"><div class="step-number">03</div><h3>Confección y Entrega</h3><p>Cada pieza es creada con dedicación, controlando cada detalle de calidad antes de llegar a vos.</p></div>
         </div>
     </section>
 
     <footer id="contacto">
         <div class="footer-content">
-            <div class="footer-col">
-                <h3>Mhoa</h3>
-                <p>Alta costura y diseño profesional. Donde la elegancia se encuentra con la funcionalidad.</p>
-            </div>
-            <div class="footer-col">
-                <h3>Contacto</h3>
-                <a href="https://wa.me/5491130568729" target="_blank">WhatsApp: +54 9 11 0000-0000</a>
-                <a href="mailto:hola@mhoa.com">hola@mhoa.com</a>
-                <p style="margin-top: 1rem;">📍 Taller en CABA / Envíos a todo el país</p>
-            </div>
-            <div class="footer-col">
-                <h3>Navegación</h3>
-                <a onclick="navigateTo('catalogo')" style="cursor:pointer">Colección</a>
-                <a onclick="navigateTo('linea-profesional')" style="cursor:pointer">Línea Profesional</a>
-                <a onclick="navigateTo('proceso')" style="cursor:pointer">El Proceso</a>
-            </div>
+            <div class="footer-col"><h3>Mhoa</h3><p>Alta costura, línea profesional y decoración. Donde la elegancia se encuentra con la funcionalidad.</p></div>
+            <div class="footer-col"><h3>Contacto</h3><a href="https://wa.me/5491100000000" target="_blank">WhatsApp: +54 9 11 0000-0000</a><a href="mailto:hola@mhoa.com">hola@mhoa.com</a><p style="margin-top: 1rem;">📍 Taller en CABA / Envíos a todo el país</p></div>
+            <div class="footer-col"><h3>Navegación</h3><a onclick="navigateTo('catalogo')" style="cursor:pointer">Colección</a><a onclick="navigateTo('linea-profesional')" style="cursor:pointer">Línea Profesional</a><a onclick="navigateTo('mhoa-deco')" style="cursor:pointer">Mhoa Deco</a><a onclick="navigateTo('proceso')" style="cursor:pointer">El Proceso</a></div>
         </div>
-        <div class="footer-bottom">
-            <p>© 2026 Mhoa. Todos los derechos reservados.</p>
-        </div>
+        <div class="footer-bottom"><p>© 2026 Mhoa. Todos los derechos reservados.</p></div>
     </footer>
 
-    <a href="https://wa.me/5491130568729?text=Hola%20Mhoa!%20Quisiera%20hacer%20una%20consulta%20sobre%20sus%20diseños." target="_blank" class="float-wpp" title="Chateá con nosotros">
-        <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
-            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
-        </svg>
+    <a href="https://wa.me/5491100000000?text=Hola%20Mhoa!%20Quisiera%20hacer%20una%20consulta." target="_blank" class="float-wpp" title="Chateá con nosotros">
+        <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
     </a>
 
     <script>
-        let products = [];
-        let cart = [];
-        let currentTheme = localStorage.getItem('mhoa_theme') || 'light';
-        let currentCarouselIndex = 0;
+        let products = []; let cart = []; let currentTheme = localStorage.getItem('mhoa_theme') || 'light'; let currentCarouselIndex = 0;
+        document.addEventListener('DOMContentLoaded', () => { applyTheme(currentTheme); cargarProductos(); });
 
-        document.addEventListener('DOMContentLoaded', () => {
-            applyTheme(currentTheme);
-            cargarProductos();
-        });
-
-        function navigateTo(sectionId) {
-            closeProductView();
-            setTimeout(() => {
-                const el = document.getElementById(sectionId);
-                if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-            }, 100);
-        }
-
-        function goHome() {
-            closeProductView();
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        }
+        function navigateTo(sectionId) { closeProductView(); setTimeout(() => { const el = document.getElementById(sectionId); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 100); }
+        function goHome() { closeProductView(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
 
         async function cargarProductos() {
             try {
-                const sheetURL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQDDEchlfGdj8mm8zWlXNd9nYZwEcQIuJg2toRUTbnnHIcwnY7hH_pINJfexb3oPMmkcZktmUl6xA5i/pub?gid=0&single=true&output=csv';
+                const sheetURL = 'https://docs.google.com/spreadsheets/d/e/TU_ID_DE_PUBLICACION_AQUI/pub?gid=0&single=true&output=csv';
                 let csvText = '';
-                try {
-                    const response = await fetch(sheetURL);
-                    csvText = await response.text();
-                } catch(e) {
-                    console.log("Usando datos de ejemplo");
-                    csvText = `id,title,category,shortDesc,longDesc,price,image,image2,image3,image4,badge
-1,Ainhoa,alta costura,Vestido elegante,Descripción larga,$ Consultar,https://i.postimg.cc/m2cc3gm/Buster-1.jpg,https://i.postimg.cc/TYyyk3S/Buster-2.jpg,https://i.postimg.cc/VLSS79kh/Buster-3.jpg,https://i.postimg.cc/jdWV86SL/Buster-4.jpg,Nuevo`;
-                }
+                try { const response = await fetch(sheetURL); csvText = await response.text(); } catch(e) { csvText = `id,title,category,shortDesc,longDesc,price,image,badge\n1,Ejemplo Deco,deco,Objeto decorativo,Descripción,$ 15.000,https://via.placeholder.com/600x800,`; }
                 
-                Papa.parse(csvText, {
-                    header: true,
-                    skipEmptyLines: true,
-                    complete: function(results) {
-                        products = results.data.map((p, index) => {
-                            const product = {
-                                id: p.id || index + 1,
-                                title: p.title || 'Sin nombre',
-                                category: (p.category || 'general').toLowerCase().trim(),
-                                shortDesc: p.shortDesc || '',
-                                longDesc: p.longDesc || p.shortDesc || '',
-                                price: p.price || 'Consultar',
-                                image: p.image || 'https://via.placeholder.com/600x800/f5f5f5/333?text=Mhoa',
-                                badge: (p.badge || '').trim().toLowerCase()
-                            };
-                            
-                            const images = [product.image];
-if (p.image2 && p.image2.trim()) images.push(p.image2.trim());
-if (p.image3 && p.image3.trim()) images.push(p.image3.trim());
-if (p.image4 && p.image4.trim()) images.push(p.image4.trim());
-if (p.image5 && p.image5.trim()) images.push(p.image5.trim()); // Agregado
-if (p.image6 && p.image6.trim()) images.push(p.image6.trim()); // Agregado
-if (p.image7 && p.image7.trim()) images.push(p.image7.trim()); // Agregado
-if (p.image8 && p.image8.trim()) images.push(p.image8.trim()); // Agregado
-product.images = images;
-                            
-                            const catMap = {
-                                'alta costura': 'Alta Costura',
-                                'enfermeria': 'Línea Profesional · Enfermería',
-                                'docencia': 'Línea Profesional · Docencia',
-                                'accesorios': 'Accesorios'
-                            };
-                            product.categoryLabel = catMap[product.category] || product.category;
-                            
-                            return product;
-                        });
-                        renderProductos('todos');
-                    }
-                });
-            } catch (error) {
-                console.error('Error cargando productos:', error);
-            }
+                Papa.parse(csvText, { header: true, skipEmptyLines: true, complete: function(results) {
+                    products = results.data.map((p, index) => {
+                        const product = { id: p.id || index + 1, title: p.title || 'Sin nombre', category: (p.category || 'general').toLowerCase().trim(), shortDesc: p.shortDesc || '', longDesc: p.longDesc || p.shortDesc || '', price: p.price || 'Consultar', badge: (p.badge || '').trim().toLowerCase() };
+                        
+                        // Lógica para múltiples imágenes (soporta comas o columnas image2, image3, etc.)
+                        let rawImages = p.image || ''; let images = [];
+                        if (rawImages.includes(',')) { images = rawImages.split(',').map(url => url.trim()).filter(url => url !== ''); } 
+                        else { images = [rawImages]; if (p.image2 && p.image2.trim()) images.push(p.image2.trim()); if (p.image3 && p.image3.trim()) images.push(p.image3.trim()); if (p.image4 && p.image4.trim()) images.push(p.image4.trim()); }
+                        product.images = images; product.image = images[0];
+                        
+                        const catMap = { 'alta costura': 'Alta Costura', 'enfermeria': 'Línea Profesional · Enfermería', 'docencia': 'Línea Profesional · Docencia', 'deco': 'Mhoa Deco', 'accesorios': 'Accesorios' };
+                        product.categoryLabel = catMap[product.category] || product.category;
+                        return product;
+                    });
+                    renderProductos('todos');
+                }});
+            } catch (error) { console.error('Error cargando productos:', error); }
         }
 
         function renderProductos(category) {
-            const grid = document.getElementById('product-grid');
-            grid.innerHTML = '';
+            const grid = document.getElementById('product-grid'); grid.innerHTML = '';
             const filtered = category === 'todos' ? products : products.filter(p => p.category.includes(category));
-            
             filtered.forEach(product => {
-                const card = document.createElement('div');
-                const isPro = product.category === 'enfermeria' || product.category === 'docencia';
-                card.className = `product-card ${isPro ? 'professional' : ''}`;
-                
+                const card = document.createElement('div'); card.className = 'product-card';
                 let badgeHTML = '';
-                if (product.badge === 'nuevo') {
-                    badgeHTML = '<span class="product-badge badge-new">Nuevo</span>';
-                } else if (product.badge === 'popular') {
-                    badgeHTML = '<span class="product-badge badge-popular">Popular</span>';
-                }
+                if (product.badge === 'nuevo') badgeHTML = '<span class="product-badge badge-new">Nuevo</span>';
+                else if (product.badge === 'popular') badgeHTML = '<span class="product-badge badge-popular">Popular</span>';
                 
                 const isInCart = cart.some(item => String(item.id) === String(product.id));
                 const btnText = isInCart ? '✓ Agregado' : 'Consultar';
                 const btnClass = isInCart ? 'add-cart-btn added' : 'add-cart-btn';
                 
-                card.innerHTML = `
-                    ${badgeHTML}
-                    <div class="product-img-container" onclick="openProductView(${product.id})">
-                        <img src="${product.images[0]}" alt="${product.title}" class="product-img" loading="lazy">
-                    </div>
-                    <div class="product-info">
-                        <div class="product-category">${product.categoryLabel}</div>
-                        <h3 class="product-title">${product.title}</h3>
-                        <p class="product-desc">${product.shortDesc}</p>
-                        <div class="product-footer">
-                            <span class="product-price">${product.price}</span>
-                            <div>
-                                <button class="view-btn" onclick="event.stopPropagation(); openProductView(${product.id})">Ver</button>
-                                <button class="${btnClass}" onclick="event.stopPropagation(); toggleCartProduct(${product.id})">${btnText}</button>
-                            </div>
-                        </div>
-                    </div>
-                `;
+                card.innerHTML = `${badgeHTML}<div class="product-img-container" onclick="openProductView(${product.id})"><img src="${product.images[0]}" alt="${product.title}" class="product-img" loading="lazy"></div><div class="product-info"><div class="product-category">${product.categoryLabel}</div><h3 class="product-title">${product.title}</h3><p class="product-desc">${product.shortDesc}</p><div class="product-footer"><span class="product-price">${product.price}</span><div><button class="view-btn" onclick="event.stopPropagation(); openProductView(${product.id})">Ver</button><button class="${btnClass}" onclick="event.stopPropagation(); toggleCartProduct(${product.id})">${btnText}</button></div></div></div>`;
                 grid.appendChild(card);
             });
         }
 
         function openProductView(id) {
-            const product = products.find(p => String(p.id) === String(id));
-            if (!product) return;
-            
+            const product = products.find(p => String(p.id) === String(id)); if (!product) return;
             currentCarouselIndex = 0;
-            
             const detail = document.getElementById('productDetail');
-            const whatsappMsg = encodeURIComponent(`Hola Mhoa! Vi su web y me interesa consultar por: *${product.title}*. ¿Podrían darme más detalles sobre precios y plazos?`);
-            
+            const whatsappMsg = encodeURIComponent(`Hola Mhoa! Vi su web y me interesa consultar por: *${product.title}*. ¿Podrían darme más detalles?`);
             const isInCart = cart.some(item => String(item.id) === String(product.id));
             const btnText = isInCart ? '✓ Agregado a la bolsa' : 'Agregar a la bolsa de consulta';
             const btnClass = isInCart ? 'add-cart-btn added' : 'add-cart-btn';
             
             let carouselHTML = '';
             if (product.images.length > 1) {
-                const slides = product.images.map((img, idx) => 
-                    `<div class="carousel-slide ${idx === 0 ? 'active' : ''}">
-                        <img src="${img}" alt="${product.title} - Foto ${idx + 1}" loading="lazy">
-                    </div>`
-                ).join('');
-                
-                const thumbnails = product.images.map((img, idx) => 
-                    `<img src="${img}" class="carousel-thumb ${idx === 0 ? 'active' : ''}" onclick="goToSlide(${idx})" alt="Thumbnail ${idx + 1}" loading="lazy">`
-                ).join('');
-                
-                const dots = product.images.map((_, idx) => 
-                    `<div class="carousel-dot ${idx === 0 ? 'active' : ''}" onclick="goToSlide(${idx})"></div>`
-                ).join('');
-                
-                carouselHTML = `
-                    <div class="carousel-container">
-                        <div class="carousel-main">
-                            ${slides}
-                            <button class="carousel-btn carousel-prev" onclick="prevSlide()">‹</button>
-                            <button class="carousel-btn carousel-next" onclick="nextSlide()">›</button>
-                        </div>
-                        <div class="carousel-thumbnails">${thumbnails}</div>
-                        <div class="carousel-dots">${dots}</div>
-                    </div>
-                `;
-            } else {
-                carouselHTML = `
-                    <div class="carousel-container">
-                        <div class="carousel-main">
-                            <div class="carousel-slide active">
-                                <img src="${product.images[0]}" alt="${product.title}" loading="lazy">
-                            </div>
-                        </div>
-                    </div>
-                `;
-            }
+                const slides = product.images.map((img, idx) => `<div class="carousel-slide ${idx === 0 ? 'active' : ''}"><img src="${img}" alt="${product.title} - Foto ${idx + 1}" loading="lazy"></div>`).join('');
+                const thumbnails = product.images.map((img, idx) => `<img src="${img}" class="carousel-thumb ${idx === 0 ? 'active' : ''}" onclick="goToSlide(${idx})" alt="Thumbnail ${idx + 1}" loading="lazy">`).join('');
+                const dots = product.images.map((_, idx) => `<div class="carousel-dot ${idx === 0 ? 'active' : ''}" onclick="goToSlide(${idx})"></div>`).join('');
+                carouselHTML = `<div class="carousel-container"><div class="carousel-main">${slides}<button class="carousel-btn carousel-prev" onclick="prevSlide()">‹</button><button class="carousel-btn carousel-next" onclick="nextSlide()">›</button></div><div class="carousel-thumbnails">${thumbnails}</div><div class="carousel-dots">${dots}</div></div>`;
+            } else { carouselHTML = `<div class="carousel-container"><div class="carousel-main"><div class="carousel-slide active"><img src="${product.images[0]}" alt="${product.title}" loading="lazy"></div></div></div>`; }
             
-            detail.innerHTML = `
-                <div class="product-gallery">
-                    ${carouselHTML}
-                </div>
-                <div class="product-detail-info">
-                    <span class="detail-category">${product.categoryLabel}</span>
-                    <h1>${product.title}</h1>
-                    <div style="font-size: 1.5rem; font-weight: 700; color: var(--primary); margin-bottom: 1.5rem;">${product.price}</div>
-                    <p class="detail-description">${product.longDesc}</p>
-                    
-                    <div class="detail-cta">
-                        <a href="https://wa.me/5491130568729?text=${whatsappMsg}" target="_blank" class="btn-large btn-whatsapp-large">Consultar por WhatsApp</a>
-                        <button class="btn-large ${btnClass}" style="background: var(--primary); color: var(--background); border-color: var(--primary);" onclick="toggleCartProduct(${product.id})">${btnText}</button>
-                    </div>
-                </div>
-            `;
+            detail.innerHTML = `<div class="product-gallery">${carouselHTML}</div><div class="product-detail-info"><span class="detail-category">${product.categoryLabel}</span><h1>${product.title}</h1><div style="font-size: 1.5rem; font-weight: 700; color: var(--primary); margin-bottom: 1.5rem;">${product.price}</div><p class="detail-description">${product.longDesc}</p><div class="detail-cta"><a href="https://wa.me/5491100000000?text=${whatsappMsg}" target="_blank" class="btn-large btn-whatsapp-large">Consultar por WhatsApp</a><button class="btn-large ${btnClass}" style="background: var(--primary); color: var(--background); border-color: var(--primary);" onclick="toggleCartProduct(${product.id})">${btnText}</button></div></div>`;
             
-            document.getElementById('catalogo').style.display = 'none';
-            document.querySelector('.filters-section').style.display = 'none';
-            document.querySelector('.brand-divider').style.display = 'none';
-            document.getElementById('productView').classList.add('active');
-            window.scrollTo({ top: 0, behavior: 'smooth' });
+            document.getElementById('catalogo').style.display = 'none'; document.querySelector('.filters-section').style.display = 'none';
+            document.querySelectorAll('.brand-divider').forEach(el => el.style.display = 'none');
+            document.getElementById('productView').classList.add('active'); window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
         function goToSlide(index) {
-            const slides = document.querySelectorAll('.carousel-slide');
-            const thumbs = document.querySelectorAll('.carousel-thumb');
-            const dots = document.querySelectorAll('.carousel-dot');
-            
+            const slides = document.querySelectorAll('.carousel-slide'); const thumbs = document.querySelectorAll('.carousel-thumb'); const dots = document.querySelectorAll('.carousel-dot');
             if (!slides[index]) return;
-            
-            slides.forEach(s => s.classList.remove('active'));
-            thumbs.forEach(t => t.classList.remove('active'));
-            dots.forEach(d => d.classList.remove('active'));
-            
-            slides[index].classList.add('active');
-            if (thumbs[index]) thumbs[index].classList.add('active');
-            if (dots[index]) dots[index].classList.add('active');
-            
+            slides.forEach(s => s.classList.remove('active')); thumbs.forEach(t => t.classList.remove('active')); dots.forEach(d => d.classList.remove('active'));
+            slides[index].classList.add('active'); if (thumbs[index]) thumbs[index].classList.add('active'); if (dots[index]) dots[index].classList.add('active');
             currentCarouselIndex = index;
         }
+        function nextSlide() { const slides = document.querySelectorAll('.carousel-slide'); goToSlide((currentCarouselIndex + 1) % slides.length); }
+        function prevSlide() { const slides = document.querySelectorAll('.carousel-slide'); goToSlide((currentCarouselIndex - 1 + slides.length) % slides.length); }
 
-        function nextSlide() {
-            const slides = document.querySelectorAll('.carousel-slide');
-            const nextIndex = (currentCarouselIndex + 1) % slides.length;
-            goToSlide(nextIndex);
-        }
-
-        function prevSlide() {
-            const slides = document.querySelectorAll('.carousel-slide');
-            const prevIndex = (currentCarouselIndex - 1 + slides.length) % slides.length;
-            goToSlide(prevIndex);
-        }
-
-        function closeProductView() {
-            document.getElementById('productView').classList.remove('active');
-            document.getElementById('catalogo').style.display = 'block';
-            document.querySelector('.filters-section').style.display = 'block';
-            document.querySelector('.brand-divider').style.display = 'flex';
-        }
-
-        function toggleCartProduct(id) {
-            const product = products.find(p => String(p.id) === String(id));
-            if (!product) return;
-            const index = cart.findIndex(item => String(item.id) === String(id));
-            if (index > -1) {
-                cart.splice(index, 1);
-            } else {
-                cart.push(product);
-            }
-            updateCartUI();
-            renderProductos(getCurrentFilter());
-            if (document.getElementById('productView').classList.contains('active')) openProductView(id);
-        }
-
-        function removeFromCart(id) {
-            cart = cart.filter(item => String(item.id) !== String(id));
-            updateCartUI();
-            renderProductos(getCurrentFilter());
-        }
-
-        function getCurrentFilter() {
-            const activeBtn = document.querySelector('.filter-btn.active');
-            if (!activeBtn) return 'todos';
-            return activeBtn.textContent.toLowerCase().trim() === 'todos' ? 'todos' : activeBtn.textContent.toLowerCase().trim();
-        }
-
+        function closeProductView() { document.getElementById('productView').classList.remove('active'); document.getElementById('catalogo').style.display = 'block'; document.querySelector('.filters-section').style.display = 'block'; document.querySelectorAll('.brand-divider').forEach(el => el.style.display = 'flex'); }
+        function toggleCartProduct(id) { const product = products.find(p => String(p.id) === String(id)); if (!product) return; const index = cart.findIndex(item => String(item.id) === String(id)); if (index > -1) cart.splice(index, 1); else cart.push(product); updateCartUI(); renderProductos(getCurrentFilter()); if (document.getElementById('productView').classList.contains('active')) openProductView(id); }
+        function removeFromCart(id) { cart = cart.filter(item => String(item.id) !== String(id)); updateCartUI(); renderProductos(getCurrentFilter()); }
+        function getCurrentFilter() { const activeBtn = document.querySelector('.filter-btn.active'); if (!activeBtn) return 'todos'; return activeBtn.textContent.toLowerCase().trim() === 'todos' ? 'todos' : activeBtn.textContent.toLowerCase().trim(); }
+        
         function updateCartUI() {
-            document.getElementById('cartCount').textContent = cart.length;
-            const cartItems = document.getElementById('cartItems');
-            const sendBtn = document.getElementById('cartSendBtn');
-            
-            if (cart.length === 0) {
-                cartItems.innerHTML = '<div class="cart-empty">No hay artículos seleccionados</div>';
-                sendBtn.disabled = true;
-                return;
-            }
+            document.getElementById('cartCount').textContent = cart.length; const cartItems = document.getElementById('cartItems'); const sendBtn = document.getElementById('cartSendBtn');
+            if (cart.length === 0) { cartItems.innerHTML = '<div class="cart-empty">No hay artículos seleccionados</div>'; sendBtn.disabled = true; return; }
             sendBtn.disabled = false;
-            cartItems.innerHTML = cart.map(item => `
-                <div class="cart-item">
-                    <img src="${item.images[0]}" class="cart-item-img" alt="${item.title}" loading="lazy">
-                    <div class="cart-item-info">
-                        <div class="cart-item-title">${item.title}</div>
-                        <div style="font-size: 0.8rem; color: var(--text-muted);">${item.categoryLabel}</div>
-                    </div>
-                    <button class="cart-item-remove" onclick="removeFromCart(${item.id})"></button>
-                </div>
-            `).join('');
+            cartItems.innerHTML = cart.map(item => `<div class="cart-item"><img src="${item.images[0]}" class="cart-item-img" alt="${item.title}" loading="lazy"><div class="cart-item-info"><div class="cart-item-title">${item.title}</div><div style="font-size: 0.8rem; color: var(--text-muted);">${item.categoryLabel}</div></div><button class="cart-item-remove" onclick="removeFromCart(${item.id})">✕</button></div>`).join('');
         }
-
-        function toggleCart() {
-            document.getElementById('cartPanel').classList.toggle('open');
-            document.getElementById('cartOverlay').classList.toggle('open');
-        }
-
-        function sendCartWhatsApp() {
-            if (cart.length === 0) return;
-            let mensaje = 'Hola Mhoa! Vi su web y me interesan los siguientes artículos para consultar:\n\n';
-            cart.forEach((item, idx) => { mensaje += `${idx + 1}. ${item.title}\n`; });
-            mensaje += '\n¿Podrían pasarme información sobre precios, talles y plazos de confección?';
-            window.open(`https://wa.me/5491130568729?text=${encodeURIComponent(mensaje)}`, '_blank');
-        }
-
-        function filterProducts(category, event) {
-            document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
-            if (event) event.target.classList.add('active');
-            renderProductos(category);
-        }
-
-        function toggleTheme() {
-            currentTheme = currentTheme === 'light' ? 'dark' : 'light';
-            localStorage.setItem('mhoa_theme', currentTheme);
-            applyTheme(currentTheme);
-        }
-
-        function applyTheme(theme) {
-            if (theme === 'dark') {
-                document.body.classList.add('dark-mode');
-                document.getElementById('themeBtn').innerHTML = '☀️ Claro';
-            } else {
-                document.body.classList.remove('dark-mode');
-                document.getElementById('themeBtn').innerHTML = '🌙 Oscuro';
-            }
-        }
+        function toggleCart() { document.getElementById('cartPanel').classList.toggle('open'); document.getElementById('cartOverlay').classList.toggle('open'); }
+        function sendCartWhatsApp() { if (cart.length === 0) return; let mensaje = 'Hola Mhoa! Vi su web y me interesan los siguientes artículos:\n\n'; cart.forEach((item, idx) => { mensaje += `${idx + 1}. ${item.title}\n`; }); mensaje += '\n¿Podrían pasarme información?'; window.open(`https://wa.me/5491100000000?text=${encodeURIComponent(mensaje)}`, '_blank'); }
+        function filterProducts(category, event) { document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active')); if (event) event.target.classList.add('active'); renderProductos(category); }
+        function toggleTheme() { currentTheme = currentTheme === 'light' ? 'dark' : 'light'; localStorage.setItem('mhoa_theme', currentTheme); applyTheme(currentTheme); }
+        function applyTheme(theme) { if (theme === 'dark') { document.body.classList.add('dark-mode'); document.getElementById('themeBtn').innerHTML = '☀️ Claro'; } else { document.body.classList.remove('dark-mode'); document.getElementById('themeBtn').innerHTML = '🌙 Oscuro'; } }
     </script>
 </body>
 </html>
