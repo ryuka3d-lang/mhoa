@@ -207,15 +207,40 @@
         .float-wpp:hover { transform: scale(1.1); background: #128C7E; }
 
         @media (max-width: 768px) {
-            .hero h1 { font-size: 2.5rem; }
-            .nav-links { display: none; }
-            .catalog { grid-template-columns: 1fr; }
-            .product-detail { grid-template-columns: 1fr; gap: 2rem; padding: 1rem; }
-            .carousel-main { height: 400px; }
-            .cart-panel { width: 100%; right: -100%; }
-            .brand-divider-content { grid-template-columns: 1fr; gap: 2rem; text-align: center; }
-            .divider-text { text-align: center; }
-        }
+    .hero h1 { font-size: 2.5rem; }
+    .nav-links { display: none; }
+    .catalog { grid-template-columns: 1fr; }
+    .product-detail { grid-template-columns: 1fr; gap: 2rem; padding: 1rem; }
+    .carousel-main { height: 400px; }
+    .cart-panel { width: 100%; right: -100%; }
+    .brand-divider-content { grid-template-columns: 1fr; gap: 2rem; text-align: center; }
+    .divider-text { text-align: center; }
+    
+    /* 🆕 FILTROS COMPACTOS EN MÓVIL */
+    .filters-section { 
+        top: 65px; 
+        padding: 1rem;
+    }
+    .filters { 
+        flex-wrap: nowrap; 
+        overflow-x: auto; 
+        justify-content: flex-start; 
+        gap: 8px;
+        padding-bottom: 4px;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none; /* Firefox */
+        -ms-overflow-style: none; /* IE/Edge */
+    }
+    .filters::-webkit-scrollbar { 
+        display: none; /* Chrome/Safari */
+    }
+    .filter-btn { 
+        flex-shrink: 0; 
+        padding: 8px 16px; 
+        font-size: 0.7rem;
+        white-space: nowrap;
+    }
+}
         body.dark-mode .logo-img { filter: invert(1); }
         body.dark-mode .divider-image img { filter: invert(1) drop-shadow(0 10px 30px rgba(255,255,255,0.15)); }
     </style>
